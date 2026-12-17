@@ -13,3 +13,5 @@ States: `default`, `nudge`, `hover`, `indicator`, `welcome`, `tstip`, `typing`, 
 ## Notes
 - Bot answers, candidates and assessments are sample data.
 - Colours, type and shadows copy the TF Design System values into CSS variables. Some layout sizes are still fixed pixels.
+
+Open `index.html?page=detail` or `?page=exit` to jump to the assessment details or exit password page.
